@@ -1,0 +1,42 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="anyio" />
+          <option value="certifi" />
+          <option value="dotenv" />
+          <option value="h11" />
+          <option value="httpcore" />
+          <option value="httpx" />
+          <option value="hypothesis" />
+          <option value="idna" />
+          <option value="iniconfig" />
+          <option value="packaging" />
+          <option value="pluggy" />
+          <option value="pydantic" />
+          <option value="pygments" />
+          <option value="pytest" />
+          <option value="pytest-dotenv" />
+          <option value="requests" />
+          <option value="rstr" />
+          <option value="schemathesis" />
+          <option value="trcli" />
+          <option value="typing-extensions" />
+          <option value="build" />
+          <option value="dulwich" />
+          <option value="filelock" />
+          <option value="hypothesis-graphql" />
+          <option value="msgpack" />
+          <option value="pbs-installer" />
+          <option value="platformdirs" />
+          <option value="pyproject_hooks" />
+          <option value="python-discovery" />
+          <option value="trove-classifiers" />
+          <option value="virtualenv" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
