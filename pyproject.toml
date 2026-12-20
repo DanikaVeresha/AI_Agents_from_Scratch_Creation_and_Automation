@@ -1,0 +1,31 @@
+[project]
+name = "ai-agents-from-scratch-creation-and-automation"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "dveresha",email = "deshdesh288@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-genai (>=1.0.0)",
+    "python-dotenv (>=1.0.0)",
+    "pydantic (>=2.0.0)",
+    "openai (>=3.74.1,<4.0.0)",
+    "anthropic (>=2.23.0,<3.0.0)"
+]
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=8.0.0"
+
+[tool.pytest.ini_options]
+pythonpath = ["hw_3"]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+target-version = ['py313']
