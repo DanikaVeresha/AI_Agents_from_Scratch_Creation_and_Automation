@@ -1,4 +1,3 @@
-"""Налаштування агента."""
 import os
 
 from dotenv import load_dotenv
@@ -12,15 +11,15 @@ BASE_MODEL = os.getenv("BASE_MODEL", "gemini-3.5-flash-lite").strip()
 FALLBACK_MODELS = [
     m.strip() for m in os.getenv("FALLBACK_MODELS", "").replace('"', "").split(",") if m.strip()
 ]
-# порядок перемикання: основна модель, далі запасні зі списку
+
 MODELS = [BASE_MODEL, *[m for m in FALLBACK_MODELS if m != BASE_MODEL]]
 
 OPENAI_PREFIXES = ("gpt", "o1", "o3", "o4", "chatgpt")
 
 TEMPERATURE = 0
 MAX_OUTPUT_TOKENS = 2000
-RETRIES_PER_MODEL = 2  # спроб на одну модель до перемикання на наступну
-RETRY_BASE_DELAY = 3  # секунд; зростає як 3, 6, ...
+RETRIES_PER_MODEL = 2
+RETRY_BASE_DELAY = 3
 STEP_PAUSE = 1.0
 DEFAULT_MAX_STEPS = 5
 
