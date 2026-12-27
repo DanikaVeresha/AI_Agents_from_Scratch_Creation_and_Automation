@@ -1,12 +1,11 @@
-"""Виклик моделі з повторами та перемиканням на запасні моделі."""
 import time
 
 from . import config
 from .prompts import SYSTEM
 from .schema import Step
 
-_clients: dict = {}  # клієнти створюються один раз на провайдера
-_current = 0  # індекс активної моделі в config.MODELS; після перемикання лишається на ній
+_clients: dict = {}
+_current = 0
 
 
 def _call_google(model: str, prompt: str) -> Step | None:
